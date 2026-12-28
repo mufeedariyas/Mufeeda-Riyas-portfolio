@@ -460,7 +460,7 @@ function App() {
                   </a>
 
                   <a
-                    href="https://github.com/"
+                    href="https://github.com/mufeedariyas/Mufeeda-Riyas-portfolio"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
