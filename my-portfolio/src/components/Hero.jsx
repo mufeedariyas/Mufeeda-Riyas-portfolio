@@ -12,14 +12,13 @@ function Hero() {
             I'm <span>Mufeeda Riyas</span>
           </h1>
 
-          <h2>Full Stack Developer</h2>
+          <h2>Full Stack Developer | React · Laravel · MERN</h2>
 
           <p className="hero-description">
-            Dedicated to building responsive,
-            user-friendly websites that combine clean design with reliable performance.
-            A fresher with internship experience at Square Bracket Innovation LLP,
-            including live website content and page development. Eager to learn,
-            grow and deliver meaningful digital solutions.
+            I build responsive, user-friendly websites with clean design.
+             A fresher with internship experience at Square Bracket Innovation LLP,
+              where I worked on live website content and page development. 
+              Eager to learn and grow.
           </p>
 
           <div className="hero-buttons">

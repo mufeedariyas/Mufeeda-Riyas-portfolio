@@ -67,7 +67,7 @@ const education = [
   {
     title: "Full Stack Development",
     description:
-      "Successfully completed training in frontend and backend web development, covering HTML, CSS, JavaScript, React, PHP, Laravel and MySQL, with a focus on building responsive web applications.",
+      "Completed training in frontend and backend web development, covering HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB, PHP, Laravel and MySQL, with a focus on building responsive web applications.",
   },
 ];
 

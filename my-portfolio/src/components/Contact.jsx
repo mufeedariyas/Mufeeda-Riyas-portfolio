@@ -80,7 +80,7 @@ function Contact({ handleContactSubmit }) {
 
             <textarea
               name="message"
-              placeholder="Tell me about your project..."
+              placeholder="Write Your Message..."
               rows="5"
               required
             ></textarea>

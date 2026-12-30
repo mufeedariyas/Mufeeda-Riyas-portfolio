@@ -17,6 +17,7 @@ function Experience() {
             </span>
 
             <h3>Web Development Intern</h3>
+             <h4>Square Bracket Innovation LLP, Thrissur · 3 Months</h4>
 
             <p>
               Completed my internship at Square Bracket Innovation LLP,
@@ -29,8 +30,12 @@ function Experience() {
             <div className="technology-list">
               <span>WordPress</span>
               <span>Elementor</span>
+               <span>React</span>
               <span>Content Management & Publishing</span>
               <span>Responsive Design</span>
+             
+              
+
             </div>
           </div>
         </div>

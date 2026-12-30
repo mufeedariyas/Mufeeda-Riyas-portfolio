@@ -4,7 +4,7 @@ function Education({ education }) {
       <div className="container">
 
         <div className="section-heading">
-          <p>MY ACADEMIC QUALIFICATIONS AND PROFESSIONAL DEVELOPMENT JOURNEY</p>
+          <p>MY ACADEMIC JOURNEY</p>
           <h2>My Education & <span>Qualification</span></h2>
         </div>
 

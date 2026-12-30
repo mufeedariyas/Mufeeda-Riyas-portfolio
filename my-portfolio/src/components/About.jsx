@@ -19,7 +19,7 @@ function About() {
               I am a fresher Full Stack Developer
               who enjoys bringing ideas to life through clean,
               responsive and user-friendly websites. My skills include HTML,
-              CSS, JavaScript, React, PHP, Laravel and MySQL.
+               CSS, JavaScript, React, Node.js, Express.js, MongoDB, PHP, Laravel and MySQL.
             </p>
 
             <p>
