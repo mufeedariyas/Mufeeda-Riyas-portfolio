@@ -56,6 +56,13 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     link: "https://routex-sage.vercel.app",
   },
+   {
+    name: "Night VFX Studio",
+    category: "Website Content Management",
+    description:
+      "Updated and edited content on a React-based website using VS Code, making changes according to client requirements while keeping the layout clean and consistent.",
+    technologies: ["VS Code"],
+  },
 ];
 
 const education = [
