@@ -42,11 +42,11 @@ const projects = [
     link: "https://welvetskie.com/about-us/",
   },
   {
-    name: "Night VFX Studio",
-    category: "Website Content Management",
+    name: "Hospital mamagement system",
+    category: "MERN Stack Development",
     description:
-      "Updated and edited content on a React-based website using VS Code, making changes according to client requirements while keeping the layout clean and consistent.",
-    technologies: ["VS Code"],
+      "Developed a full-stack Hospital Management System as a personal learning project using the MERN stack. The application is designed to manage hospital operations, including patient records, doctor information, and appointment management. Implemented REST APIs and JWT-based authentication to support secure access and efficient data management.",
+    technologies: ["React.js, JavaScript, Node.js, Express.js, MongoDB, Mongoose, REST API, JWT, HTML, CSS, Postman"],
   },
   {
     name: "HTML Website Design",
@@ -56,13 +56,7 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     link: "https://routex-sage.vercel.app",
   },
-   {
-    name: "Night VFX Studio",
-    category: "Website Content Management",
-    description:
-      "Updated and edited content on a React-based website using VS Code, making changes according to client requirements while keeping the layout clean and consistent.",
-    technologies: ["VS Code"],
-  },
+   
 ];
 
 const education = [
