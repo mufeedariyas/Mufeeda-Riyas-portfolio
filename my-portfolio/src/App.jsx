@@ -47,6 +47,7 @@ const projects = [
     description:
       "Developed a full-stack Hospital Management System as a personal learning project using the MERN stack. The application is designed to manage hospital operations, including patient records, doctor information, and appointment management. Implemented REST APIs and JWT-based authentication to support secure access and efficient data management.",
     technologies: ["React.js, JavaScript, Node.js, Express.js, MongoDB, Mongoose, REST API, JWT, HTML, CSS, Postman"],
+     link: "https://hospital-management-system-psi-wheat.vercel.app",
   },
   {
     name: "HTML Website Design",
